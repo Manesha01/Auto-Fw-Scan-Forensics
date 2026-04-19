@@ -1,0 +1,19 @@
+{
+    "firmware": "Blinky_Infected.hex",
+    "firmware_path": "C:\\Users\\ASUS\\Downloads\\Y4S1\\RP\\Uditha\\Uditha\\Blinky_Infected.hex",
+    "timestamp": "2026-03-07T08:52:20.882582Z",
+    "verdict": "MALICIOUS",
+    "stopped_by": "security_guard",
+    "alert_count": 1,
+    "mem_write_count": 0,
+    "alerts": [
+        {
+            "type": "ram_execution",
+            "severity": "critical",
+            "address": "0x20000000",
+            "message": "Execution from RAM at 0x20000000 \u2014 possible shellcode injection"
+        }
+    ],
+    "mem_writes": [],
+    "error": null
+}

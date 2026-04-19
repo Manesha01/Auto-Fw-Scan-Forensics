@@ -1,0 +1,42 @@
+{
+    "firmware": "tampered_padded.bin",
+    "firmware_path": "C:\\Users\\ASUS\\Downloads\\Y4S1\\RP\\samples\\tampered\\tampered_padded.bin",
+    "timestamp": "2026-03-06T09:34:24.081579Z",
+    "status": "FAIL",
+    "device_model": "tampered_padded_bin",
+    "component_name": "full_image",
+    "crypto_verified": false,
+    "heuristic_verified": false,
+    "baseline_match": false,
+    "details": {
+        "crypto": {
+            "crypto_passed": false,
+            "hash_match": false,
+            "signature_valid": false,
+            "actual_sha256": "82ace3c67267b4c6832032bb98906e0134fdc93fa8e7de3bd4e539211e914154",
+            "errors": [
+                "No .sha256 sidecar file found \u2014 hash check skipped",
+                "No public key provided \u2014 RSA check skipped"
+            ]
+        },
+        "heuristic_alerts": [
+            {
+                "type": "abnormal_size",
+                "file": "C:\\Users\\ASUS\\Downloads\\Y4S1\\RP\\samples\\tampered\\tampered_padded.bin",
+                "severity": "medium",
+                "message": "Firmware unusually large: 67.62 MB (threshold: 16 MB)",
+                "evidence": "actual=70,909,952 bytes"
+            }
+        ],
+        "baseline_results": [
+            {
+                "component": "full_image",
+                "match": false,
+                "expected_sha256": null,
+                "actual_sha256": null,
+                "deviation_percent": null,
+                "error": "No baseline entry for model='tampered_padded_bin' component='full_image'"
+            }
+        ]
+    }
+}

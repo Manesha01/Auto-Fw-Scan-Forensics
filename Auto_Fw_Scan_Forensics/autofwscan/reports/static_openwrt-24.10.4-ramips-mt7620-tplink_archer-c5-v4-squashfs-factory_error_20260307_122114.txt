@@ -1,0 +1,16 @@
+=================================================================
+  AutoFwScan-Forensics | Module 2: Static Signature Detection
+=================================================================
+  File    : openwrt-24.10.4-ramips-mt7620-tplink_archer-c5-v4-squashfs-factory.bin
+  Scanned : 2026-03-07 12:21:13
+=================================================================
+
+[!] ANALYSIS ERROR
+---------------------------------------------
+  Failed to unpack firmware
+
+  Troubleshooting:
+  1. Make sure 'firmware_backdoor_detector.py' is in the static folder
+  2. Install: pip install yara-python reportlab
+  3. Install: sudo apt install binwalk
+=================================================================

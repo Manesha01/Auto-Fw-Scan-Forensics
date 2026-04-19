@@ -1,0 +1,49 @@
+{
+    "firmware": "wr940nv3_wr941ndv6_en_3_16_9_up_boot(150312).bin",
+    "firmware_path": "C:\\Users\\ASUS\\Downloads\\Y4S1\\RP\\samples\\tampered\\wr940nv3_wr941ndv6_en_3_16_9_up_boot(150312).bin",
+    "timestamp": "2026-03-06T09:13:58.822893Z",
+    "status": "FAIL",
+    "device_model": "TP-Link_WR940N",
+    "component_name": "tplink_wr940n_factory",
+    "crypto_verified": false,
+    "heuristic_verified": false,
+    "baseline_match": true,
+    "details": {
+        "crypto": {
+            "crypto_passed": false,
+            "hash_match": false,
+            "signature_valid": false,
+            "actual_sha256": "51ab99cb89cd07720af45de8cf0a67d45e96ee910e01a03bf220535faef934f7",
+            "errors": [
+                "No .sha256 sidecar file found \u2014 hash check skipped",
+                "No public key provided \u2014 RSA check skipped"
+            ]
+        },
+        "heuristic_alerts": [
+            {
+                "type": "future_timestamp",
+                "file": "C:\\Users\\ASUS\\Downloads\\Y4S1\\RP\\samples\\tampered\\wr940nv3_wr941ndv6_en_3_16_9_up_boot(150312).bin",
+                "severity": "high",
+                "message": "Modification time is in the future: 2034-12-31 18:30:00 UTC",
+                "evidence": "mtime=2034-12-31T18:30:00+00:00"
+            },
+            {
+                "type": "vendor_id_found",
+                "file": "C:\\Users\\ASUS\\Downloads\\Y4S1\\RP\\samples\\tampered\\wr940nv3_wr941ndv6_en_3_16_9_up_boot(150312).bin",
+                "severity": "info",
+                "message": "Vendor ID detected in header",
+                "evidence": "TP-LINK"
+            }
+        ],
+        "baseline_results": [
+            {
+                "component": "tplink_wr940n_factory",
+                "match": true,
+                "expected_sha256": "51ab99cb89cd07720af45de8cf0a67d45e96ee910e01a03bf220535faef934f7",
+                "actual_sha256": "51ab99cb89cd07720af45de8cf0a67d45e96ee910e01a03bf220535faef934f7",
+                "deviation_percent": 0.0,
+                "error": null
+            }
+        ]
+    }
+}

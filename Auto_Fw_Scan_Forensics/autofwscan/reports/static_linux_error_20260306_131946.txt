@@ -1,0 +1,17 @@
+=================================================================
+  AutoFwScan-Forensics | Module 2: Static Signature Detection
+=================================================================
+  File    : linux.bin
+  Scanned : 2026-03-06 13:19:46
+=================================================================
+
+[!] ANALYSIS ERROR
+---------------------------------------------
+  Could not import BackdoorDetector: No module named 'yara'
+Make sure 'firmware_backdoor_detector.py' is in the static folder.
+
+  Troubleshooting:
+  1. Make sure 'firmware_backdoor_detector.py' is in the static folder
+  2. Install: pip install yara-python reportlab
+  3. Install: sudo apt install binwalk
+=================================================================

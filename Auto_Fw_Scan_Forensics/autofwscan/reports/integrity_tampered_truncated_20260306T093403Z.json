@@ -1,0 +1,42 @@
+{
+    "firmware": "tampered_truncated.bin",
+    "firmware_path": "C:\\Users\\ASUS\\Downloads\\Y4S1\\RP\\samples\\tampered\\tampered_truncated.bin",
+    "timestamp": "2026-03-06T09:34:03.471236Z",
+    "status": "FAIL",
+    "device_model": "tampered_truncated_bin",
+    "component_name": "full_image",
+    "crypto_verified": false,
+    "heuristic_verified": false,
+    "baseline_match": false,
+    "details": {
+        "crypto": {
+            "crypto_passed": false,
+            "hash_match": false,
+            "signature_valid": false,
+            "actual_sha256": "3ceffbe5bd07209ee10e8cf888a8dcf696e22fe0adde00fb409bb4f6f4cab2dc",
+            "errors": [
+                "No .sha256 sidecar file found \u2014 hash check skipped",
+                "No public key provided \u2014 RSA check skipped"
+            ]
+        },
+        "heuristic_alerts": [
+            {
+                "type": "abnormal_size",
+                "file": "C:\\Users\\ASUS\\Downloads\\Y4S1\\RP\\samples\\tampered\\tampered_truncated.bin",
+                "severity": "high",
+                "message": "Firmware unusually small: 10.0 KB (threshold: 100 KB)",
+                "evidence": "actual=10,240 bytes"
+            }
+        ],
+        "baseline_results": [
+            {
+                "component": "full_image",
+                "match": false,
+                "expected_sha256": null,
+                "actual_sha256": null,
+                "deviation_percent": null,
+                "error": "No baseline entry for model='tampered_truncated_bin' component='full_image'"
+            }
+        ]
+    }
+}

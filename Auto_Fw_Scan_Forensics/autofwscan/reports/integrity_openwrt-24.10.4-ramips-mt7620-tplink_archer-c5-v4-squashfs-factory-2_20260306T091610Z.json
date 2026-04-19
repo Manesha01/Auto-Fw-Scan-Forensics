@@ -1,0 +1,34 @@
+{
+    "firmware": "openwrt-24.10.4-ramips-mt7620-tplink_archer-c5-v4-squashfs-factory-2.bin",
+    "firmware_path": "C:\\Users\\ASUS\\Downloads\\Y4S1\\RP\\samples\\tampered\\openwrt-24.10.4-ramips-mt7620-tplink_archer-c5-v4-squashfs-factory-2.bin",
+    "timestamp": "2026-03-06T09:16:10.499093Z",
+    "status": "SUSPICIOUS",
+    "device_model": "TP-Link_Archer_C5",
+    "component_name": "tplink_archer_c5_factory",
+    "crypto_verified": false,
+    "heuristic_verified": true,
+    "baseline_match": true,
+    "details": {
+        "crypto": {
+            "crypto_passed": false,
+            "hash_match": false,
+            "signature_valid": false,
+            "actual_sha256": "e44285d71b8f7ba6f53a37cb29475d53d5e682d7fbed7af47521b6b9d8ffe00a",
+            "errors": [
+                "No .sha256 sidecar file found \u2014 hash check skipped",
+                "No public key provided \u2014 RSA check skipped"
+            ]
+        },
+        "heuristic_alerts": [],
+        "baseline_results": [
+            {
+                "component": "tplink_archer_c5_factory",
+                "match": true,
+                "expected_sha256": "e44285d71b8f7ba6f53a37cb29475d53d5e682d7fbed7af47521b6b9d8ffe00a",
+                "actual_sha256": "e44285d71b8f7ba6f53a37cb29475d53d5e682d7fbed7af47521b6b9d8ffe00a",
+                "deviation_percent": 0.0,
+                "error": null
+            }
+        ]
+    }
+}

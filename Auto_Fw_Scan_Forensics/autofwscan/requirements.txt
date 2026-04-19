@@ -1,0 +1,68 @@
+# =============================================================================
+# AutoFwScan-Forensics - Central Dashboard Dependencies
+# Project ID: 25-26J-054
+# Last Updated: 2025-02-25
+# =============================================================================
+# Usage: pip install -r requirements.txt
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# DASHBOARD CORE (GUI & Integration)
+# -----------------------------------------------------------------------------
+customtkinter==5.2.2          # Modern GUI framework for dashboard
+pillow==12.1.1                # Image handling for GUI and reports
+
+# -----------------------------------------------------------------------------
+# MODULE 1: Entropy & Unpacking (Manesha - IT22005526)
+# [UPDATED - Now includes all entropy module dependencies]
+# -----------------------------------------------------------------------------
+numpy==1.26.4                 # Entropy calculations (Shannon, Rényi, 3-gram)
+matplotlib==3.8.2             # Entropy visualization plots (GUI & reports)
+scipy==1.11.4                 # Statistical analysis for entropy thresholds
+binwalk==2.1.0                # Firmware extraction and unpacking
+
+# -----------------------------------------------------------------------------
+# MODULE 2: Static Signature Detection (Samarasinghe - IT22346490)
+# -----------------------------------------------------------------------------
+yara-python==4.5.4            # YARA rule-based signature detection
+reportlab==4.4.10             # PDF report generation
+# binwalk==2.1.0              # Already listed in Module 1 (shared dependency)
+# Note: yara-python requires Microsoft Visual C++ Build Tools on Windows
+
+# -----------------------------------------------------------------------------
+# MODULE 3: Emulation & Behavioral Monitoring (Umayanga - IT22893116)
+# [PENDING - Will be updated when module is integrated]
+# -----------------------------------------------------------------------------
+unicorn==2.0.1              # CPU emulation framework
+intelhex==2.3.0             # Intel HEX file parsing
+
+# -----------------------------------------------------------------------------
+# MODULE 4: Integrity & Tampering Detection (Bomal - IT22032188)
+# -----------------------------------------------------------------------------
+pycryptodome==3.23.0          # RSA/SHA-256 cryptographic verification
+lief==0.17.0                  # Binary parsing and metadata extraction
+pytest==8.4.2                 # Automated testing framework
+colorama==0.4.6               # Colored console output for CLI
+Pygments==2.19.2              # Syntax highlighting for reports
+
+# -----------------------------------------------------------------------------
+# SHARED DEPENDENCIES (All Modules)
+# -----------------------------------------------------------------------------
+requests==2.32.4              # HTTP requests (for baseline updates, etc.)
+certifi==2025.8.3             # SSL certificate verification
+charset-normalizer==3.4.4     # Character encoding detection
+idna==3.10                    # Internationalized Domain Names
+urllib3==2.5.0                # HTTP library with connection pooling
+
+# -----------------------------------------------------------------------------
+# DEVELOPMENT & TESTING (Optional)
+# -----------------------------------------------------------------------------
+# pytest-cov==4.1.0           # Test coverage reporting
+# black==24.8.0               # Code formatting
+# flake8==7.1.1               # Code linting
+
+# -----------------------------------------------------------------------------
+# PYTHON VERSION REQUIREMENT
+# -----------------------------------------------------------------------------
+# Python 3.11 or 3.12 recommended (Python 3.14 may have compatibility issues
+# with some packages like yara-python due to lack of pre-built wheels)

@@ -1,0 +1,41 @@
+{
+    "firmware": "wr940nv3_wr941ndv6_en_3_16_9_up_boot(150312).bin",
+    "firmware_path": "C:\\Users\\ASUS\\Downloads\\Y4S1\\RP\\Dashboard\\modules\\integrity\\samples\\clean\\tplink_wr940n\\wr940nv3_wr941ndv6_en_3_16_9_up_boot(150312).bin",
+    "timestamp": "2026-03-06T07:58:25.365214Z",
+    "status": "PASS",
+    "device_model": "TP-Link_WR940N",
+    "component_name": "tplink_wr940n_factory",
+    "crypto_verified": true,
+    "heuristic_verified": true,
+    "baseline_match": true,
+    "details": {
+        "crypto": {
+            "crypto_passed": true,
+            "hash_match": true,
+            "signature_valid": false,
+            "actual_sha256": "51ab99cb89cd07720af45de8cf0a67d45e96ee910e01a03bf220535faef934f7",
+            "errors": [
+                "No public key provided \u2014 RSA check skipped"
+            ]
+        },
+        "heuristic_alerts": [
+            {
+                "type": "vendor_id_found",
+                "file": "C:\\Users\\ASUS\\Downloads\\Y4S1\\RP\\Dashboard\\modules\\integrity\\samples\\clean\\tplink_wr940n\\wr940nv3_wr941ndv6_en_3_16_9_up_boot(150312).bin",
+                "severity": "info",
+                "message": "Vendor ID detected in header",
+                "evidence": "TP-LINK"
+            }
+        ],
+        "baseline_results": [
+            {
+                "component": "tplink_wr940n_factory",
+                "match": true,
+                "expected_sha256": "51ab99cb89cd07720af45de8cf0a67d45e96ee910e01a03bf220535faef934f7",
+                "actual_sha256": "51ab99cb89cd07720af45de8cf0a67d45e96ee910e01a03bf220535faef934f7",
+                "deviation_percent": 0.0,
+                "error": null
+            }
+        ]
+    }
+}

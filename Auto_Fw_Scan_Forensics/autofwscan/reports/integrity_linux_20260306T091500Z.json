@@ -1,0 +1,42 @@
+{
+    "firmware": "linux.bin",
+    "firmware_path": "C:\\Users\\ASUS\\Downloads\\Y4S1\\RP\\samples\\tampered\\linux.bin",
+    "timestamp": "2026-03-06T09:15:00.549693Z",
+    "status": "FAIL",
+    "device_model": "DD-WRT_Misc",
+    "component_name": "full_image",
+    "crypto_verified": false,
+    "heuristic_verified": false,
+    "baseline_match": true,
+    "details": {
+        "crypto": {
+            "crypto_passed": false,
+            "hash_match": false,
+            "signature_valid": false,
+            "actual_sha256": "264bc1e5fc8058ca0df6743b8fc2821a83bc30151aa074f493311ffd0893062f",
+            "errors": [
+                "No .sha256 sidecar file found \u2014 hash check skipped",
+                "No public key provided \u2014 RSA check skipped"
+            ]
+        },
+        "heuristic_alerts": [
+            {
+                "type": "suspicious_backdate",
+                "file": "C:\\Users\\ASUS\\Downloads\\Y4S1\\RP\\samples\\tampered\\linux.bin",
+                "severity": "medium",
+                "message": "Suspiciously old modification time: 1995-06-15",
+                "evidence": "mtime=1995-06-15T06:30:00+00:00"
+            }
+        ],
+        "baseline_results": [
+            {
+                "component": "full_image",
+                "match": true,
+                "expected_sha256": "264bc1e5fc8058ca0df6743b8fc2821a83bc30151aa074f493311ffd0893062f",
+                "actual_sha256": "264bc1e5fc8058ca0df6743b8fc2821a83bc30151aa074f493311ffd0893062f",
+                "deviation_percent": 0.0,
+                "error": null
+            }
+        ]
+    }
+}
